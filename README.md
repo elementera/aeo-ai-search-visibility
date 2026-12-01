@@ -56,21 +56,21 @@ You can also call the skill directly in Claude Code with `/lenz-ai-visibility-gu
 
 - **[Lenz](https://lenz.elementera.com/?r=cld): run it across AI assistants.** Lenz asks AI assistants the questions buyers ask, without your business name, and shows how often each one names your business and which competitors it names instead. It reads your website and writes the buyer questions from it, and you review the list before anything runs.
 - **[Originum](https://www.elementera.com/product/originum?r=cld): content from what only you know.** When a change needs a new page, FAQ or post, Originum interviews you, draws out your insights, your take on the industry and the customer stories that prove it, and turns them into blog posts, service pages, FAQs and social posts, each with an originality score.
-- **[Managed AEO services](https://www.elementera.com/managed-aeo-services?utm_source=github&utm_medium=referral&utm_campaign=claude-plugin): have it done for you.** [Book an AEO consult](https://www.elementera.com/aeo-booking?r=cld) with Elementera.
+- **[Managed AEO services](https://www.elementera.com/managed-aeo-services): have it done for you.** [Book an AEO consult](https://www.elementera.com/aeo-booking?r=cld) with Elementera.
 
-Lenz and Originum are made by [Elementera](https://www.elementera.com/?utm_source=github&utm_medium=referral&utm_campaign=claude-plugin).
+Lenz and Originum are made by [Elementera](https://www.elementera.com/).
 
 ## Learn more about AEO and AI search visibility
 
-- [How to do prompt research for AEO](https://www.elementera.com/blog/how-to-do-prompt-research-aeo-ai-search-optimization?utm_source=github&utm_medium=referral&utm_campaign=claude-plugin)
-- [What an AI visibility audit actually covers for small and mid-sized businesses](https://www.elementera.com/blog/what-an-ai-visibility-audit-actually-covers-for-smbs?utm_source=github&utm_medium=referral&utm_campaign=claude-plugin)
-- [What is llms.txt and how to add it for AI bots](https://www.elementera.com/blog/what-is-llms-txt-how-implement-for-ai-bots-2026-guide?utm_source=github&utm_medium=referral&utm_campaign=claude-plugin)
-- [AI crawler check: can AI bots read your site?](https://www.elementera.com/tools/ai-crawler-check?utm_source=github&utm_medium=referral&utm_campaign=claude-plugin)
-- [Free AEO tools](https://www.elementera.com/free-tools?utm_source=github&utm_medium=referral&utm_campaign=claude-plugin)
+- [How to do prompt research for AEO](https://www.elementera.com/blog/how-to-do-prompt-research-aeo-ai-search-optimization)
+- [What an AI visibility audit actually covers for small and mid-sized businesses](https://www.elementera.com/blog/what-an-ai-visibility-audit-actually-covers-for-smbs)
+- [What is llms.txt and how to add it for AI bots](https://www.elementera.com/blog/what-is-llms-txt-how-implement-for-ai-bots-2026-guide)
+- [AI crawler check: can AI bots read your site?](https://www.elementera.com/tools/ai-crawler-check)
+- [Free AEO tools](https://www.elementera.com/free-tools)
 
 ## Support
 
-Questions or problems: open an issue in this repository, or use [elementera.com/contact](https://www.elementera.com/contact?utm_source=github&utm_medium=referral&utm_campaign=claude-plugin).
+Questions or problems: open an issue in this repository, or use [elementera.com/contact](https://www.elementera.com/contact).
 
 ## License
 
